@@ -5,4 +5,5 @@ R-Card es un sistema que permite el almacenamiento de las compras realizadas en 
 
 ## Manuales
 * [Manual de usuario](https://github.com/Supreme-Tempest/R-Card_Frontend/wiki/Manual-de-usuario)
+* [Manual técnico](https://github.com/Supreme-Tempest/R-Card_Frontend/wiki/Manual-t%C3%A9cnico)
 
