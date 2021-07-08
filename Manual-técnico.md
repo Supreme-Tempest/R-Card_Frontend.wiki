@@ -36,10 +36,10 @@ A continuación, se describen las diferentes tecnologías para la realización d
 * Se ha utilizado MySQL Workbench como herramienta para implementar la base de datos.
 <li>Para la implementación de la página web, se utilizaron las siguientes tecnologías:
     <ul>
-       <li>La estructura y apariencia visual fueron realizadas con HTML y CSS3 respectivamente.</li> 
+       <li>La estructura y apariencia visual fueron realizadas con HTML, Pug y CSS3 respectivamente.</li>
+       <li>Chart.js para la realización de gráficos</li> 
        <li>Se utilizó Node.js para la parte de Backend.</li>
     </ul>
-
 
 ## Estructura del código fuente
 ### Estructura de archivos y directorios de la página web
