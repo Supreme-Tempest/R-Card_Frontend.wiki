@@ -19,8 +19,11 @@
 </li>
 
 # Introducción
+La creación de este manual tiene como objetivo explicar las decisiones tomadas durante la implementación de software desarrollados para este proyecto, conocido por el equipo como R-Card. Se presentan y de se da una descripción de las plataformas utilizadas en el desarrollo de la aplicación.
 ## Propósito
+Con la creación de este manual se busca facilitar la resolución de problemas que pueda presentar alguna característica interna del código fuente, dar mantenimiento al mismo e incluso ofrecer posibles puntos de inicio para la incorporación de nuevas características, optimizaciones y otra clase de modificaciones requeridas.
 ## Alcance
+El presente documento fue diseñado para explicar el funcionamiento de la página R-Card junto con la base de datos y demás tecnologías. Puede ser tomado como referente para futuros proyectos semejantes.
 # Ambiente de operación
 ## Perspectiva del producto
 ## Ambiente de desarrollo utilizado
