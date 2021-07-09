@@ -83,3 +83,9 @@ Tercera opción del menú. Aquí se encuentra el detalle de todos los productos 
 Al lado derecho se encuentra una tabla para ingresar información sobre el ingreso de productos existentes o nuevos.
 
 ![compras2](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/compras2.png)
+
+### Ventas
+Cuarta opción del menú. En el lado derecho se encuentran dos campos a rellenar, código del producto y cantidad. Al ser completados, la información se trasladará a la tabla que se encuentra en el lado derecho. Esta tabla representa una factura en la cual se acumularán todos los productos ingresados y el total. Cuando la información esté completa, bajo la tabla se encuentra el botón "facturar", la cuál generará una factura electrónica con los detalles de todos los productos.
+
+![ventas](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/ventas.png)
+
