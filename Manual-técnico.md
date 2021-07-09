@@ -1,34 +1,50 @@
 # Contenido
-<li><a href="#">1.Introducción</a>
+<li><a href="#item1">1.Introducción</a>
    <ul>
-       <li><a href="#">1.1 Propósito</a></li>
-       <li><a href="#">1.2 Alcance</a></li>
+       <li><a href="#item2">1.1 Propósito</a></li>
+       <li><a href="#item3">1.2 Alcance</a></li>
    </ul>
 </li> ​
-<li><a href="#">2. Ambiente de operación</a>
+<li><a href="#item4">2. Ambiente de operación</a>
    <ul>
-       <li><a href="#">2.1 Perspectiva del producto.</a></li>
-       <li><a href="#">2.2 Ambiente de desarrollo utilizado.</a></li> 
-       <li><a href="#">2.3 Estructura del código fuente.</a>
+       <li><a href="#item5">2.1 Perspectiva del producto.</a></li>
+       <li><a href="#item6">2.2 Ambiente de desarrollo utilizado.</a></li> 
+       <li><a href="#item7">2.3 Estructura del código fuente.</a>
             <ul>
-               <li><a href="#">2.3.1 Estructura de archivos y directorios de la página web.</a></li>
-               <li><a href="#">2.3.2 Estructura de la base de datos.</a></li> 
-               <li><a href="#">2.3.3 Esquema de la base de datos.</a>
+               <li><a href="#item8">2.3.1 Estructura de archivos y directorios de la página web.</a></li>
+               <li><a href="#item9">2.3.2 Estructura de la base de datos.</a></li> 
+               <li><a href="#item10">2.3.3 Esquema de la base de datos.</a>
             </ul>​
    </ul>
 </li>
+<a name="item1"></a>
 
 # Introducción
 La creación de este manual tiene como objetivo explicar las decisiones tomadas durante la implementación de software desarrollados para este proyecto, conocido por el equipo como R-Card. Se presentan y de se da una descripción de las plataformas utilizadas en el desarrollo de la aplicación.
+
+<a name="item2"></a>
+
 ## Propósito
 Con la creación de este manual se busca facilitar la resolución de problemas que pueda presentar alguna característica interna del código fuente, dar mantenimiento al mismo e incluso ofrecer posibles puntos de inicio para la incorporación de nuevas características, optimizaciones y otra clase de modificaciones requeridas.
+
+<a name="item3"></a>
+
 ## Alcance
 El presente documento fue diseñado para explicar el funcionamiento de la página R-Card junto con la base de datos y demás tecnologías. Puede ser tomado como referente para futuros proyectos semejantes.
+
+<a name="item4"></a>
+
 # Ambiente de operación
+
+<a name="item5"></a>
+
 ## Perspectiva del producto
 El sistema está diseñado por una página web y una base de datos. En la base se encuentra la información necesaria para el correcto funcionamiento de la página web, desde los usuarios involucrados, las ventas, compras y estadísticas. <br>
  La lógica está distribuida entre la página web y la base de datos.
 La página web es responsive y se puede accesar a él desde cualquier dispositivo que tenga un navegador compatible con HTML, CSS y Javascript. Aún así, se recomienda utilizar los navegadores más reconocidos como son Google Chrome, Safari y Mozilla Firefox.
+
+<a name="item6"></a>
+
 ## Ambiente de desarrollo utilizado.
 A continuación, se describen las diferentes tecnologías para la realización del proyecto:
 * Las computadoras utilizadas cuentan con distribución Linux/GNU y Microsoft Windows 10.
@@ -41,6 +57,8 @@ A continuación, se describen las diferentes tecnologías para la realización d
        <li>Se utilizó Node.js para la parte de Backend.</li>
     </ul>
 
+<a name="item7"></a>
+
 ## Estructura del código fuente
 A continuación se presenta la estructura del código fuente de la página web , todos los archivos y directorios se encuentran ubicados dentro de la misma carpeta raíz. Está dividido en tres repositorios diferentes: R-Card_Backend,R-Card_Frontend,R-Card_FrontEnd_views.
 Para facilitar la comprensión en la lectura se toman las siguientes consideraciones:
@@ -48,6 +66,7 @@ Para facilitar la comprensión en la lectura se toman las siguientes consideraci
 * Se adjunta descripción general de los archivos o directorios al lado de sus nombres.
 * Los archivos tienen su extensión correspondiente. Los directorios no tienen extensión de archivos.
 
+<a name="item8"></a>
 
 ### Estructura de archivos y directorios de la página web
 * **R-Card_Frontend:**
@@ -232,9 +251,24 @@ Los siguientes archivos son comunes para los tres repositorios:
 <li>package-lock.json</li>
 <li>package.json</li>
 
-### Estructura de la base de datos
-El siguiente es el diagrama Entidad-Relación de la base de datos
+<a name="item9"></a>
 
+### Estructura de la base de datos
+El siguiente es el diagrama Entidad-Relación de la base de datos para la página web <br>
+![Entidad-Relación](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/er.png)
+
+<a name="item10"></a>
 
 ### Esquema de la base de datos
+* Cliente <br>
+![Cliente](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/cliente.png)
+* Movimiento <br>
+![Movimiento](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/movimiento.png)
+* Producto <br>
+![producto](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/producto.png)
+* Tarjeta <br>
+![Tarjeta](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/tarjeta.png)
+* Vendedor <br>
+![Vendedor](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/ImgDataBase/vendedor.png)
+
 
