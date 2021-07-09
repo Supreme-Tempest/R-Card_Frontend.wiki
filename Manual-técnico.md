@@ -54,7 +54,7 @@ Para facilitar la comprensión en la lectura se toman las siguientes consideraci
 <li>public
     <ul>
        <li>fonts (Contiene los diferentes tipos de fuentes utilizados)</li>
-       <li>images (Imágenes e íconos)</li> 
+       <li>images C</li> 
        <li>javascript (Funciones para realizar acciones al presionar los botones)</li>
        <li>Stylesheets (Archivos CSS para las diferentes vistas de la página web)</li>
        <li>Vendor (Contiene archivos Boostrap a utilizar en las vistas) </li>
@@ -192,6 +192,47 @@ Para facilitar la comprensión en la lectura se toman las siguientes consideraci
            <ul>
       </li>
 
+<li>CSS
+           <ul>
+              <li>ClienteNuevo-Grid.css</li>
+              <li>Clientes-Grid.css</li>
+              <li>ComprasNuevo-Grid.css</li>
+              <li>ComprasRegistro-Grid.css</li>
+              <li>Estadisticas.css</li>
+              <li>Ventas-Grid.css</li>
+              <li>global.css</li>
+              <li>master.css</li>
+           <ul>
+      </li>
+
+<li>HTML
+           <ul>
+              <li>ClienteNuevo-Grid.html</li>
+              <li>ClientesLista.html</li>
+              <li>ComprasNuevo.html</li>
+              <li>ComprasRegistro.html</li>
+              <li>Estadisticas.html</li>
+              <li>Login.html</li>
+              <li>Ventas.html</li>
+              <li>menu.pug</li>
+           <ul>
+      </li>
+<li>IMG (Imágenes)</li>
+<br>
+<li>fonts</li>
+<br>
+<li>Index.html</li>
+<br>
+Los siguientes archivos son comunes para los tres repositorios:
+<li>.gitignore</li>
+<li>LICENSE</li>
+<li>README.md</li>
+<li>app.js</li>
+<li>middleware.js</li>
+<li>package-lock.json</li>
+<li>package.json</li>
+
 ### Estructura de la base de datos
+
 ### Esquema de la base de datos
 
