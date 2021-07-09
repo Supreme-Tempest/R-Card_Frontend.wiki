@@ -42,7 +42,156 @@ A continuación, se describen las diferentes tecnologías para la realización d
     </ul>
 
 ## Estructura del código fuente
+A continuación se presenta la estructura del código fuente de la página web , todos los archivos y directorios se encuentran ubicados dentro de la misma carpeta raíz. Está dividido en tres repositorios diferentes: R-Card_Backend,R-Card_Frontend,R-Card_FrontEnd_views.
+Para facilitar la comprensión en la lectura se toman las siguientes consideraciones:
+* El anidamiento indica jerarquía entre los elementos.
+* Se adjunta descripción general de los archivos o directorios al lado de sus nombres.
+* Los archivos tienen su extensión correspondiente. Los directorios no tienen extensión de archivos.
+
+
 ### Estructura de archivos y directorios de la página web
+* **R-Card_Frontend:**
+<li>public
+    <ul>
+       <li>fonts (Contiene los diferentes tipos de fuentes utilizados)</li>
+       <li>images (Imágenes e íconos)</li> 
+       <li>javascript (Funciones para realizar acciones al presionar los botones)</li>
+       <li>Stylesheets (Archivos CSS para las diferentes vistas de la página web)</li>
+       <li>Vendor (Contiene archivos Boostrap a utilizar en las vistas) </li>
+    </ul>
+
+<li>routes
+    <ul>
+       <li>Tools (Carpeta que contiene request o peticiones y diferentes rutas) </li>
+       <li>Employees.js</li> 
+       <li>admin.js</li>
+       <li>clients.js</li>
+       <li>diagnostics.js</li>
+       <li>index.js</li>
+       <li>products.js</li>
+       <li>sales.js</li>
+       <li>user.js</li>
+    </ul>
+
+<li>views
+    <ul>
+       <li>Employee</li>
+       <li>client</li> 
+       <li>diagnostic</li>
+       <li>purchase</li>
+       <li>sale</li>
+       <li>tools</li>
+       <li>user</li>
+       <li>eror.pug</li>
+       <li>imports.pug</li>
+       <li>index.pug</li>
+       <li>login.pug</li>
+       <li>signup.pug</li>
+    </ul>
+
+* **R-Card_Backend:**
+<li>controllers
+    <ul>
+       <li>authorization
+           <ul>
+              <li>auth.js</li>
+           </ul>
+       </li>
+      <li>client
+           <ul>
+              <li>client.js</li>
+              <li>listclient.js</li>
+           <ul>
+      </li>
+      <li>product
+           <ul>
+              <li>identificative.js</li>
+              <li>identificativeType.js</li>
+              <li>listproduct.js</li>
+              <li>product.js</li>
+              <li>productType.js</li>
+           <ul>
+      </li>
+      <li>tools
+           <ul>
+              <li>pagination.js</li>
+           <ul>
+      </li>
+     <li>users
+           <ul>
+              <li>listUser.js</li>
+              <li>roles.js</li>
+              <li>theUser.js</li>
+              <li>users.js</li>
+           <ul>
+      </li>
+      <li>workshop
+           <ul>
+              <li>department.js</li>
+              <li>listworkshop.js</li>
+              <li>municipio.js</li>
+              <li>workshop.js</li>
+           <ul>
+      </li>
+</li>
+
+<li>models
+    <ul>
+       <li>client
+           <ul>
+              <li>clientt.js</li>
+           </ul>
+       </li>
+      <li>product
+           <ul>
+              <li>identificative.js</li>
+              <li>identificativeType.js</li>
+              <li>product.js</li>
+              <li>productType.js</li>
+           <ul>
+      </li>
+      <li>users
+           <ul>
+              <li>role.js</li>
+              <li>user.js</li>
+           <ul>
+      </li>
+      <li>workshop
+           <ul>
+              <li>department.js</li>
+              <li>municipio.js</li>
+              <li>workshop.js</li>
+           <ul>
+      </li>
+      <li>query.sql (Inserts en diferentes campos de la base de datos)</li>
+</li>
+
+<li>routes
+    <ul>
+       <li>clients.js</li>
+       <li>index.js</li>
+       <li>products.js</li>
+       <li>users.js</li> 
+       <li>workshops.js</li>
+    </ul>
+
+<li>services
+    <ul>
+       <li>initService.js</li>
+    </ul>
+
+<li>tools
+    <ul>
+       <li>roles.js</li>
+    </ul>
+
+* **R-Card_FrontEnd_views:**
+<li>.vscode
+           <ul>
+              <li>settings.jason</li>
+           <ul>
+      </li>
+
 ### Estructura de la base de datos
 ### Esquema de la base de datos
 
