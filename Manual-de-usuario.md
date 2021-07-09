@@ -8,12 +8,13 @@
 <li><a href="#item4">2. Opciones del sistema</a>
    <ul>
        <li><a href="#item5">2.1 Ingreso al sistema</a></li>
-       <li><a href="#item6">2.2 Menú principal.</a></li> 
-       <li><a href="#item7">2.3 Estructura del código fuente.</a>
+       <li><a href="#item7">2.2 Menú principal.</a>
             <ul>
-               <li><a href="#item8">2.3.1 Estructura de archivos y directorios de la página web.</a></li>
-               <li><a href="#item9">2.3.2 Estructura de la base de datos.</a></li> 
-               <li><a href="#item10">2.3.3 Esquema de la base de datos.</a>
+               <li><a href="#item8">2.2.1 Estadísticas</a></li>
+               <li><a href="#item9">2.2.2 Clientes</a></li> 
+               <li><a href="#item10">2.2.3 Compras</a></li>
+               <li><a href="#item10">2.2.4 Ventas</a></li>
+               <li><a href="#item10">2.2.5 Empleados</a></li>
             </ul>​
    </ul>
 </li>
@@ -37,9 +38,48 @@ Al iniciar se mostrará en pantalla la siguiente vista:
 En el área derecha de la pantalla se encontrarán dos campos a ser rellenados antes de poder ingresar el sistema:
 * **Usuario:** Se rellena el campo con el nombre de usuario asignado.
 * **Contraseña:** Se rellena el campo con la contraseña adecuada según el nombre de usuario.
-Si uno de los dos campos mencionados anteriormente contiene datos erróneos, se mostrará un mensaje indicando el error y se tendrá que ingresar los datos de manera correcta para ingresar al sistema.
+Si uno de los dos campos mencionados anteriormente contiene datos erróneos, se mostrará un mensaje indicando el error y se tendrá que ingresar los datos de manera correcta para ingresar al sistema. 
 <br>
-Si el ingreso de sesión ocurre de manera exitosa tendrá acceso a la siguiente pantalla:
-![login](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/inicio.png)
+Si el ingreso de sesión ocurre de manera exitosa tendrá acceso a la siguiente vista: 
+
+![inicio](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/inicio.png)
+<br>
 
 ## Menú principal
+Según el rol de usuario que haya sido ingresado, podrá acceder a las opciones del siguiente menú:
+
+![principal](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/principal.png)
+<br>
+
+Las opciones del menú a las que se puede tener acceso son:
+* Estadísticas
+* Clientes
+* Compras
+* Ventas
+* Empleados
+
+### Estadísticas
+La primera opción que se muestra en el menú es la de estadística. Aquí podrá conocer el total de clientes, compras totales, ventas totales y total de productos vendidos. Además, se podrá filtrar los datos en ventas por mes o ventas por año, según la información que se desee conocer. 
+<br>
+Al lado izquierdo se encuentran dos tablas, las cuales dan la información de un "Top 3" de productos más y menos vendidos. Al lado derecho se encuentra un botón color naranja llamado "graficar". Al presionar sobre él, se generaran los gráficos de acuerdo a los filtros previamente seleccionados.
+
+![estadisticas](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/estadistica.png)
+
+### Clientes
+Segunda opción del menú. En ella se encuentra la información de los clientes registrados, tal como su número de tarjeta y su nombre completo.
+
+![clientes](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/clientes.png)
+<br>
+
+Al presionar el botón superior izquierdo de color celeste "Agregar cliente", se mostrarán los campos necesarios para registrar a un nuevo cliente. Luego de llenar los campos requeridos, al presionar el botón guardar, el cliente quedará registrado en la base de datos.
+
+![agregar clientes](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/agregarc.png)
+
+### Compras
+Tercera opción del menú. Aquí se encuentra el detalle de todos los productos disponibles. 
+
+![compras1](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/compras1.png)
+
+Al lado derecho se encuentra una tabla para ingresar información sobre el ingreso de productos existentes o nuevos.
+
+![compras2](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/compras2.png)
