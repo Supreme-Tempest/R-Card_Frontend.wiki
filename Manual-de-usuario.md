@@ -38,5 +38,8 @@ En el área derecha de la pantalla se encontrarán dos campos a ser rellenados a
 * **Usuario:** Se rellena el campo con el nombre de usuario asignado.
 * **Contraseña:** Se rellena el campo con la contraseña adecuada según el nombre de usuario.
 Si uno de los dos campos mencionados anteriormente contiene datos erróneos, se mostrará un mensaje indicando el error y se tendrá que ingresar los datos de manera correcta para ingresar al sistema.
+<br>
+Si el ingreso de sesión ocurre de manera exitosa tendrá acceso a la siguiente pantalla:
+![login](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/inicio.png)
 
 ## Menú principal
