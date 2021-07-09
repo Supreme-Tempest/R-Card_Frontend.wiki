@@ -233,6 +233,8 @@ Los siguientes archivos son comunes para los tres repositorios:
 <li>package.json</li>
 
 ### Estructura de la base de datos
+El siguiente es el diagrama Entidad-Relación de la base de datos
+
 
 ### Esquema de la base de datos
 
