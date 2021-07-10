@@ -89,3 +89,13 @@ Cuarta opción del menú. En el lado derecho se encuentran dos campos a rellenar
 
 ![ventas](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/ventas.png)
 
+### Empleados
+
+última opción del menú. En ella se encuentra la información de los empleados registrados, tal como su número de carnet, nombre completo y el rol que desempeñan.
+
+![empleados1](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/empleados1.png)
+<br>
+
+Al lado derecho se encuentra una tabla para registrar a un nuevo empleado, así como asignar un rol y una sucursal.
+
+![empleados2](https://github.com/Supreme-Tempest/R-Card_Frontend/blob/master/public/images/SystemImg/empleados2.png) 
